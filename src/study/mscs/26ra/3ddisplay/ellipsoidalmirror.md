@@ -7,6 +7,8 @@ icon: note-sticky
 
 https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-15-21999
 
+https://patents.google.com/patent/US10869022B2
+
 一种单投影仪，低成本的3d显示。
 
 用椭球面布置镜子阵列反射光，并用特殊散射膜过滤，模拟多投影仪效果。
